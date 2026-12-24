@@ -55,7 +55,8 @@
       <nav
         class="relative px-5 py-2 flex flex-wrap justify-between items-start pt-5 bg-white"
       >
-        <a
+      <h1>41054031</h1>
+        {% comment %} <a
           class="order-2"
 
           href="{% url 'home-site:home' %}"
@@ -66,7 +67,7 @@
             src=" {% static 'base/image/logo.png' %} "
             alt=""
           />
-        </a>
+        </a> {% endcomment %}
         <!-- Search Box -->
         {% block search_box %} {% include 'base/plates/search-plate.html' %} {% endblock search_box %}
 
